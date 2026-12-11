@@ -1,0 +1,8 @@
+{
+  "name": "Custom Name & Word Tracing Worksheet Generator",
+  "description": "100% vector printable handwriting tracing worksheet generator for child names and up to 3 custom words with Preschool, Kindergarten, and Grade 1 primary lines and 6 Free/Pro themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
