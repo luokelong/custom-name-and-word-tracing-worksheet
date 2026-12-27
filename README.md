@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Custom Name & Word Tracing Worksheet Generator
 
 Create crisp, print-ready handwriting practice sheets for your child's name or custom sight words in seconds—right from your browser. **Custom Name & Word Tracing Worksheet Generator** lets parents and teachers enter a child's name or up to three custom words, pick age-appropriate primary handwriting line heights, choose dashed or solid tracing styles, preview six curated themes in real time, and download a 100% vector PDF built for razor-sharp home or classroom printing.
